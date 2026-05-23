@@ -1,0 +1,14 @@
+The gradle-wrapper.jar cannot be committed here because it is a binary.
+
+To generate it, run ONE of these on your local machine (requires Gradle 8.10 installed):
+
+    cd intellij-fiesta-dark
+    gradle wrapper --gradle-version 8.10
+
+Or, on Windows with Java installed, download the binary directly:
+
+    Invoke-WebRequest `
+      "https://raw.githubusercontent.com/gradle/gradle/v8.10.0/gradle/wrapper/gradle-wrapper.jar" `
+      -OutFile gradle\wrapper\gradle-wrapper.jar
+
+After placing gradle-wrapper.jar here, .\package.ps1 will work.

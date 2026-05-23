@@ -1,0 +1,66 @@
+<idea-plugin>
+  <id>com.aneudy2000.fiestadark</id>
+  <name>Fiesta Dark</name>
+  <version>0.2.0</version>
+  <vendor email="aneudy2000@gmail.com" url="https://github.com/aneudy2000">Jose</vendor>
+
+  <description><![CDATA[
+    <p><b>Fiesta Dark</b> — a dark, minimalistic theme inspired by the San Antonio Spurs
+    Fiesta tricolor identity (pink / turquoise / orange, 1989–2002, revived 2025–26).</p>
+    <p>Ships with <b>9 variations of the Fiesta palette</b>:</p>
+    <ul>
+      <li><b>Fiesta Dark</b> — the classic balanced pink / turquoise / orange</li>
+      <li><b>Pink</b> — pink takes both keywords and functions, orange for numbers</li>
+      <li><b>Turquoise</b> — turquoise and mint take both keywords and functions, orange for numbers</li>
+      <li><b>Sunset</b> — orange keywords, pink functions, gold numbers</li>
+      <li><b>Inverted</b> — classic with the pink/turquoise roles swapped</li>
+      <li><b>Vivid</b> — boosted saturation of the classic Fiesta tricolor</li>
+      <li><b>Coral</b> — warm pink-orange spectrum: coral, peach, gold</li>
+      <li><b>High Contrast</b> — pure-black BG with boosted Fiesta accents (AAA where possible)</li>
+      <li><b>AMOLED</b> — pure-black BG with the classic Fiesta accents (great for OLED)</li>
+    </ul>
+    <ul>
+      <li>Editor chrome stays neutral grayscale — Fiesta colors live only in code</li>
+      <li>WCAG AA contrast on all syntax tokens, every variant</li>
+      <li>Full coverage: Java, Kotlin, Python, JavaScript/TypeScript, Go, Rust, HTML, CSS, Markdown, JSON, YAML</li>
+    </ul>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <b>0.2.0</b> — Added 8 new variations of the Fiesta palette: Pink, Turquoise, Sunset, Inverted, Vivid, Coral, High Contrast, AMOLED. All WCAG AA.<br>
+    <b>0.1.0</b> — Initial release.
+  ]]></change-notes>
+
+  <idea-version since-build="231"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="FiestaDark"              path="/themes/FiestaDark.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDark"/>
+
+    <themeProvider id="FiestaDarkPink"          path="/themes/FiestaDarkPink.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkPink"/>
+
+    <themeProvider id="FiestaDarkTurquoise"     path="/themes/FiestaDarkTurquoise.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkTurquoise"/>
+
+    <themeProvider id="FiestaDarkSunset"        path="/themes/FiestaDarkSunset.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkSunset"/>
+
+    <themeProvider id="FiestaDarkInverted"      path="/themes/FiestaDarkInverted.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkInverted"/>
+
+    <themeProvider id="FiestaDarkVivid"         path="/themes/FiestaDarkVivid.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkVivid"/>
+
+    <themeProvider id="FiestaDarkCoral"         path="/themes/FiestaDarkCoral.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkCoral"/>
+
+    <themeProvider id="FiestaDarkHighContrast"  path="/themes/FiestaDarkHighContrast.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkHighContrast"/>
+
+    <themeProvider id="FiestaDarkAMOLED"        path="/themes/FiestaDarkAMOLED.theme.json"/>
+    <bundledColorScheme path="/themes/FiestaDarkAMOLED"/>
+  </extensions>
+</idea-plugin>
